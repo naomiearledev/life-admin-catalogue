@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    A relative base, so the catalogue works from any path, for example inside
+    GitHub Pages under /life-admin-catalogue/ (decisions 0074 and 0076). Don't
+    pass --base-href: it only takes absolute paths.
+  -->
+  <base href="./">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Life Admin design system catalogue.">
+  <!-- Public but unlisted: keep search engines out (decision 0076). -->
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>Life Admin catalogue</title>
+</head>
+<body>
+  <!--
+    Starts flutter_soloud's web audio engine (its bundled WebAssembly) so
+    moments play sounds in the browser too.
+  -->
+  <script src="assets/packages/flutter_soloud/web/init_soloud.js" defer></script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
